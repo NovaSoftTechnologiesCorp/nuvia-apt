@@ -1,25 +1,5 @@
 Package: nuvia
 Architecture: amd64
-Version: 2.0.0+154.20
-Priority: optional
-Section: net
-Maintainer: NovaSoft Technologies <hola@nuviasoftware.com>
-Installed-Size: 121372
-Depends: libatk1.0-0 (>= 2.7.91), libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libdrm2 (>= 2.4.75), libepoxy0 (>= 1.0), libfontconfig1 (>= 2.12.6), libgbm1 (>= 7.11~1), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.39.90), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.6.0), libgtk-3-0 (>= 3.21.4), libharfbuzz0b (>= 0.6.0), libpango-1.0-0 (>= 1.29.4), libpangocairo-1.0-0 (>= 1.14.0), libsecret-1-0 (>= 0.7), libstdc++6 (>= 11), libx11-6, libxcomposite1 (>= 1:0.4.5), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxrandr2, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, pulseaudio-utils, ffmpeg
-Recommends: geoclue-2.0
-Filename: pool/main/n/nuvia/nuvia_2.0.0+154.20_amd64.deb
-Size: 53117132
-MD5sum: 09e6f8972d09553555f2e642e1d1e224
-SHA1: e73fe3b8ce1ae63b5ae41483f32c1039afab86d2
-SHA256: 222f849475b02faf41f72b56209225f10d52c09002451fe295bf656122bc9e00
-SHA512: 76faf003d90907e5548237e4d5e26a6a6156220b36fcb47a29881820d95f9df3d96db5bce71e7234c7c3d05099a1ed7b4b4bd6a4702c1a90bf876344f980cb04
-Homepage: https://nuviasoftware.com
-Description: Nuvia, more than dating
- Meet people near you, chat with photos, videos and voice notes, call by
- voice or video, plan dates and send gifts from the Marketplace.
-
-Package: nuvia
-Architecture: amd64
 Version: 2.1.3+175.37
 Priority: optional
 Section: net
@@ -53,6 +33,26 @@ MD5sum: fc9b01a3a379d303aa017569a349cc41
 SHA1: 5f6c47a95180fe6329ab0ee12bac9d681697c828
 SHA256: 8f25d0b4118c1d74bf38d504ff20ab3af8f57b90b8715f49d706edb54fd9cdaf
 SHA512: e6656b800092abaab0c6518385638cd8b9b881b55d322a79594d43d694891771a844551c914a0aef1975b37be29cd8e90f9dcae2d232ef83f628b6107f7e82f1
+Homepage: https://nuviasoftware.com
+Description: Nuvia, more than dating
+ Meet people near you, chat with photos, videos and voice notes, call by
+ voice or video, plan dates and send gifts from the Marketplace.
+
+Package: nuvia
+Architecture: amd64
+Version: 2.1.3+177.41
+Priority: optional
+Section: net
+Maintainer: NovaSoft Technologies <hola@nuviasoftware.com>
+Installed-Size: 121824
+Depends: libatk1.0-0 (>= 2.7.91), libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libdrm2 (>= 2.4.75), libepoxy0 (>= 1.0), libfontconfig1 (>= 2.12.6), libgbm1 (>= 7.11~1), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.39.90), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.6.0), libgtk-3-0 (>= 3.21.4), libharfbuzz0b (>= 0.6.0), libpango-1.0-0 (>= 1.29.4), libpangocairo-1.0-0 (>= 1.14.0), libsecret-1-0 (>= 0.7), libstdc++6 (>= 11), libx11-6, libxcomposite1 (>= 1:0.4.5), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxrandr2, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, pulseaudio-utils, ffmpeg
+Recommends: geoclue-2.0
+Filename: pool/main/n/nuvia/nuvia_2.1.3+177.41_amd64.deb
+Size: 53203418
+MD5sum: 23756ccc8a4ba0b2a1dc225cfcef746b
+SHA1: dad8cfd3bd3cc37872b7af8b674d378b8dd4b500
+SHA256: 4c3b1413cd8abc3c07709331da012ce4b1f9300b6c1bbb8bb6eaec394ca6fd67
+SHA512: 5019fbb4113d9aebf193ba080a27ca73e6483a37e911137b9b98c3c8c8836e0b8034b65b5f11437a7eaadd3a688888d2363d6867653c679c24297b9cc9440a33
 Homepage: https://nuviasoftware.com
 Description: Nuvia, more than dating
  Meet people near you, chat with photos, videos and voice notes, call by
