@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Fri, 01 Jan 2027 19:41:16 +0000
+Date: Fri, 01 Jan 2027 19:55:44 +0000
 Description: Nuvia for Linux
 Label: Nuvia
 Origin: Nuvia
 Suite: stable
 MD5Sum:
- d8803c4638bcf06a1cbfd6bee657890c              163 Release
- 5c0d8c6263bc613d8726e7ab819e37f5             4368 main/binary-amd64/Packages
- 067aeb57eb3a585466cc232b9445d52f             1278 main/binary-amd64/Packages.gz
+ a2f9fac98c40b774b7fe7750708eeaa1              163 Release
+ 9735b7908132b04f26c06857c9fd6615             4368 main/binary-amd64/Packages
+ 42fdaaf6206ad8f2107aba5923591d29             1269 main/binary-amd64/Packages.gz
 SHA1:
- da79ecf4072bdd83fbeee56283795edf80bf6ec8              163 Release
- 8c613c19ba3be2542b8aedca636069600f1063a6             4368 main/binary-amd64/Packages
- eee20315a2fbc2740f2bae85434bbc3dcbcc4546             1278 main/binary-amd64/Packages.gz
+ e9e1b76531bf678735331e799b7eb5e839697c75              163 Release
+ ba9201182a832e3e078f451c2ba23d71ad601b18             4368 main/binary-amd64/Packages
+ bf2319088f058d73a97b3adc0f0ae68eb05bba79             1269 main/binary-amd64/Packages.gz
 SHA256:
- 202754dc65cd62ef3623fba86e1fb79d1c9926ee8c394c8cb760325a227979a5              163 Release
- 0e47cf7bb719f0215e4b51fb5c423813a798a039664eec45a5266064d401bd25             4368 main/binary-amd64/Packages
- 9bb2c74ccf4382a4e89a16654f9e68dbab591c5d7be74a338ceb6247e97d28ad             1278 main/binary-amd64/Packages.gz
+ 3601f0b5f3d1f1237eb2b5eae83be7f7c873d11da09d5bdbb99011bae58d3cee              163 Release
+ 30f3b9d26728b41b10c01bf80d37c3a25e574271ebfe71cffeb507765f5c0dcf             4368 main/binary-amd64/Packages
+ 5e1f21d0dcd15dcedae52d47a928729117a0e1bcc2d5336b1663d0c8c45d1cbd             1269 main/binary-amd64/Packages.gz
 SHA512:
- b3ad433242435ab5ca3e10e658d8de9321c83ff8a4f94255e3c396e36f8af4fe62e76ca09393b763d1ade660dcae982aabdd2c9bb3d825a92bfdeaf436d3178b              163 Release
- 42fe2e1d5b71e9eccc7c72e6031edeb5decedc43f477ecffe326efde55b6649ab11855e869cc73a57eb86ceeba5aeb65eee2453635b0905c37f7f96919da1c8d             4368 main/binary-amd64/Packages
- 7f4ef27ac6f3be672efe45d04e429e7e6967f8aea4672d0f72e2f77d1f6d4302dd58df68b950464551f71e4f64f410c9eb456c57f5e7222dd08f18303f0817c1             1278 main/binary-amd64/Packages.gz
+ cf8dd8f28427e309274a2b66a92b0fd56493530cff1f5221b870100b398f0312e8c6ac8e611ebfc71a8a6c1883e14cb26295afa038c1d2e1759180948276c169              163 Release
+ 1964e459ee00caaff8ab332bac211bf9fc46513620d3d7b30895a2e30db681985da13b0e62bb470221ad45e0369cf09fd2835d951b6e113271d3eafa8f8f0a13             4368 main/binary-amd64/Packages
+ a4c70e384fe9ef797f792a10b31fbc6fa67297f7d47caf4754c4f4be62b57b7249a71ab860526f4fc041e43fe259c7612f6d24744acac7eed145e8a2eca06edb             1269 main/binary-amd64/Packages.gz
